@@ -1,0 +1,1 @@
+* Presburger arithmetic overview and context: http://www.cs.cmu.edu/~aada/courses/15251s18/www/slides/lec25.pdf
